@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+}
+
+.calc-header {
+    margin-bottom: 16px;
+}
+
+.calc-header h2 {
+    font-size: 1.5rem;
+    color: #38bdf8;
+    margin-bottom: 4px;
+}
+
+.calc-header span {
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+.calculator {
+    background-color: #1e293b;
+    border: 1.5px solid #334155;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45);
+}
+
+.display {
+    background-color: #0f172a;
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-align: right;
+    margin-bottom: 18px;
+    border: 1px solid #334155;
+    min-height: 86px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.history {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    min-height: 20px;
+    word-wrap: break-word;
+}
+
+.current {
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: #ffffff;
+    overflow-x: auto;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    padding: 16px 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.number {
+    background-color: #334155;
+    color: #f8fafc;
+}
+
+.number:hover {
+    background-color: #475569;
+}
+
+.operator {
+    background-color: #0284c7;
+    color: #ffffff;
+}
+
+.operator:hover {
+    background-color: #0369a1;
+}
+
+.control {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+.control:hover {
+    background-color: #b91c1c;
+}
+
+.equals {
+    background-color: #10b981;
+    color: #ffffff;
+}
+
+.equals:hover {
+    background-color: #059669;
+}
+
+footer {
+    margin-top: 18px;
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
